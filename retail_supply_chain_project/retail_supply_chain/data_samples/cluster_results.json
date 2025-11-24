@@ -1,0 +1,52 @@
+[
+  {
+    "key": "P001|NYC",
+    "cluster": 3,
+    "demand_pattern": "Pattern_3"
+  },
+  {
+    "key": "P002|LA",
+    "cluster": 0,
+    "demand_pattern": "Pattern_0"
+  },
+  {
+    "key": "P003|CHI",
+    "cluster": 2,
+    "demand_pattern": "Pattern_2"
+  },
+  {
+    "key": "P004|HOU",
+    "cluster": 0,
+    "demand_pattern": "Pattern_0"
+  },
+  {
+    "key": "P005|PHX",
+    "cluster": 1,
+    "demand_pattern": "Pattern_1"
+  },
+  {
+    "key": "P006|SF",
+    "cluster": 3,
+    "demand_pattern": "Pattern_3"
+  },
+  {
+    "key": "P007|SEA",
+    "cluster": 2,
+    "demand_pattern": "Pattern_2"
+  },
+  {
+    "key": "P008|MIA",
+    "cluster": 0,
+    "demand_pattern": "Pattern_0"
+  },
+  {
+    "key": "P009|BOS",
+    "cluster": 1,
+    "demand_pattern": "Pattern_1"
+  },
+  {
+    "key": "P010|DEN",
+    "cluster": 3,
+    "demand_pattern": "Pattern_3"
+  }
+]
